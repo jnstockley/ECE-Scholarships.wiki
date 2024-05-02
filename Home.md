@@ -16,13 +16,13 @@ The purpose of this application is to provide a better interface for ECE Scholar
 * [Versioning](Developer-Documentation#versioning)
 
 ## Product Information
-* [User Manual](https://github.com/sep-23/team_02/wiki/User-Manual)
-* [Tech Stack](https://github.com/sep-23/team_02/wiki/Tech-Stack)
+* [User Manual](User-Manual)
+* [Tech Stack](Tech-Stack)
 
 ## Product Updates
-* [Sprint 1 Artifacts](https://github.com/sep-23/team_02/wiki/Sprint-1-Artifacts)
-* [Sprint 2 Artifacts](https://github.com/sep-23/team_02/wiki/Sprint-2-Artifacts)
-* [Sprint 3 Artifacts](https://github.com/sep-23/team_02/wiki/Sprint-3-Artifacts)
-* [Sprint 4 Artifacts](https://github.com/sep-23/team_02/wiki/Sprint-4-Artifacts)
-* [Sprint 5 Artifacts](https://github.com/sep-23/team_02/wiki/Sprint-5-Artifacts)
-* [Sprint 6 Artifacts](https://github.com/sep-23/team_02/wiki/Sprint-6-Artifacts)
+* [Sprint 1 Artifacts](Sprint-1-Artifacts)
+* [Sprint 2 Artifacts](Sprint-2-Artifacts)
+* [Sprint 3 Artifacts](Sprint-3-Artifacts)
+* [Sprint 4 Artifacts](Sprint-4-Artifacts)
+* [Sprint 5 Artifacts](Sprint-5-Artifacts)
+* [Sprint 6 Artifacts](Sprint-6-Artifacts)
